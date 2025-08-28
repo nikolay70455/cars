@@ -1,0 +1,151 @@
+@media (max-width:1024px){
+    .ford{
+        width: 70%;
+        height: auto;
+    }
+    .conteiner{
+        padding: 0 20px;
+    }
+    .why_right_content{
+        width: 100%;
+        padding: 50px;
+    }
+    .why_wrapper{
+        flex-direction: column;
+        align-items: center;
+    }
+    .why_right_content_inner{
+        margin-left: 0;
+        margin: 0 auto;
+        
+    }
+    .why_right_title{
+        margin-left: 0;
+        text-align: center;
+    }
+    .cards_title{
+        text-align: center;
+    }
+    .contacts_right{
+        width: 50%;
+    }
+}
+@media (max-width:768px){
+    .ford{
+        bottom: -100px;
+        right: 25px;
+    }
+    .header_title{
+        font-size: 60px;
+    }
+    .header_text{
+        font-size: 32px;
+    }
+    .service_wrapper{
+       
+        flex-direction: column;
+        align-items: center;
+    }
+    .service_title{
+        text-align: center;
+    }
+    .service_header_button{
+        margin: 0 auto;
+        margin-bottom: 50px;
+        margin-top: 25px;
+    }
+    .contacts_wrapper{
+        flex-direction: column;
+        align-items: center;
+    }
+    .contacts_right{
+        width: 100%;
+    }
+    .adress{
+        text-align: center;
+    }
+    .text_adress{
+        text-align: center;
+        width: 100%;
+        max-width: 153px;
+        margin: 0 auto;
+    }
+    .time{
+        text-align: center;
+    }
+    .tel{
+        text-align: center;
+    }
+    .contacts_right{
+        padding-bottom: 20px;
+    }
+    }
+
+@media (max-width:425px){
+    .menu{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .header_title{
+        text-align: center;
+       
+    }
+    .header_text{
+        text-align: center;
+    }
+    .sub_text{
+        text-align: center;
+    }
+    .header_button{
+        margin: 0 auto;
+    }
+    .social_icones{
+        margin-left: 0;
+       justify-content: center;
+    }
+    .ford{
+        width: 90%;
+    }
+    .service_right{
+      
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .service_item{
+        width: 100%;
+    }
+    .cards_wrapper{
+       flex-direction: column;
+    }
+    .text{
+        width: 70%;
+    }
+    .footer_wrapper{
+        flex-direction: column;
+        gap: 25px;
+    }
+    .footer{
+       margin-top: 50px;
+    }
+
+
+}
+@media (max-width:375px){
+    .header_tel{
+        font-size: 30px;
+    }
+    .header_title{
+        font-size: 54px;
+        margin-bottom: 15px;
+    }
+    .contacts_title_right{
+        text-align: center;
+    }
+}
+@media (max-width:320px){
+    .why_right_content_inner{
+        width: 100%;
+    }
+}

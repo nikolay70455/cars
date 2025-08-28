@@ -1,0 +1,483 @@
+.header{
+    background-color: #21062A;
+    position: relative;
+}
+.conteiner{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+.menu{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 47px;
+}
+.header_tel{
+    color: #FFF;
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+}
+.header_title{
+    padding-top: 105px;
+    color:  #FFF;
+/* Заголовок H0 */
+font-family: Oswald;
+font-size: 72px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+}
+.header_text{
+    color:  #FFF;
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+}
+.sub_text{
+    padding-top: 30px;
+    padding-bottom: 30px;
+    color:  #FFF;
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.header_button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#FFF;
+    /* Кнопка */
+    font-family: Oswald;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    text-transform: uppercase;
+background-color: #5A0D67;
+width: 250px;
+height: 50px;
+flex-shrink: 0;
+margin-top: 50px;
+}
+.social_icones{
+    display: flex;
+    gap:10px;
+    margin-left: 70px;
+    padding-top: 70px;
+    padding-bottom: 118px;
+}
+.ford{
+    display: block;
+    position: absolute;
+    bottom: -200px;
+    right: 0;
+    width: 814px;
+height: 462px;
+flex-shrink: 0;
+}
+.service{
+    margin-top: 300px;
+    margin-bottom: 100px;
+}
+.service_wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.service_left{
+    max-width: 504px;
+}
+.service_title{
+    color:  #21062A;
+padding-bottom: 50px;
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+}
+.service_subtitle{
+    color:  #5A0D67;
+padding-bottom: 12px;
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.service_text{
+    color: #2C2B2B;
+padding-bottom: 12px;
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.service_header_button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color:#FFF;
+    /* Кнопка */
+    font-family: Oswald;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 300;
+    line-height: normal;
+    text-transform: uppercase;
+background-color: #5A0D67;
+width: 250px;
+height: 50px;
+flex-shrink: 0;
+margin-top: 50px;
+}
+.bottom_text{
+    margin-bottom: 69px;
+}
+.service_item{
+    display: flex;
+    width: 450px;
+    align-items: center;
+    border:  1px solid #C4C4C4;
+    background: #FFF;
+    padding: 20px 0 20px 19px;
+}
+.service_num{
+    margin-right: 40px;
+    transform: rotate(-90deg);
+    color: #C4C4C4;
+
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+border:  1px solid #C4C4C4;
+}
+.service_list{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+.one{
+    width: 500px;
+    border: 2px solid  #5A0D67;
+background: #FFF;
+
+}
+
+.numtext_title{
+    color:  #2C2B2B;
+
+/* Заголовок H2 */
+font-family: Oswald;
+font-size: 24px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.one_title{
+    color: #5A0D67;
+
+/* Заголовок H2 */
+font-family: Oswald;
+font-size: 24px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.one_num{
+    color:  #5A0D67;
+
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+}
+.why{
+    margin-top: 100px;
+}
+.why_wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+.why_right_content{
+    background-color: #21062A;
+    width: 785px;
+    
+}
+.inner_title{
+    color:  #FFF;
+
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+padding-top: 20px;
+}
+.inner_text{
+    color:  #FFF;
+
+/* Заголовок H2 */
+font-family: Oswald;
+font-size: 24px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.inner_sub_text{
+    color:  #C4C4C4;
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+
+}
+.why_right_content_inner{
+    width: 316px;
+    margin-left: 185px;
+}
+.why_right_title{
+    color:  #21062A;
+
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+margin-left: 185px;
+padding-bottom: 50px;
+}
+.last{
+    padding-bottom: 45px;
+}
+.first{
+    padding-top: 23px;
+}
+.cards_wrapper{
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+    padding-bottom: 153px;
+}
+.cards_title{
+    color: #21062A;
+
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+margin-top: 100px;
+margin-bottom: 56px;
+}
+.cards_item{
+    padding: 6px 7px 4px 11px;
+    border:  1px solid  #C4C4C4;
+    background:  #FFF;
+}
+.cards_item_title{
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 5px;
+    color:  #2C2B2B;
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.cards_item_text{
+    display: flex;
+    justify-content: center;
+    color:  #2C2B2B;
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.midlle{
+    border:  1px solid  #5A0D67;
+    background:  #5A0D67;
+    color:  #FFF;
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.contacts_wrapper{
+    
+    display: flex;
+    justify-content: space-between;
+}
+
+
+h4{
+    color:  #5A0D67;
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+.text_adress{
+    color:  #2C2B2B;
+   
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+padding-bottom: 20px;
+width: 153px;
+}
+.contacts_title{
+    color:  #21062A;
+    padding-bottom: 50px;
+    padding-top: 50px;
+
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+}
+.contacts_title_right{
+    color:  #FFF;
+
+/* Заголовок H1 */
+font-family: Oswald;
+font-size: 36px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+text-transform: uppercase;
+padding-top: 50px;
+display: flex;
+justify-content: center;
+}
+.telefon{
+    padding-bottom: 57px;
+}
+.contacts_right{
+    background: #21062A;
+    width: 600px;
+}
+.contacts_right_btn{
+    color:  #FFF;
+
+/* Кнопка */
+font-family: Oswald;
+font-size: 14px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+text-transform: uppercase;
+background:  #5A0D67;
+width: 250px;
+height: 50px;
+flex-shrink: 0;
+text-align: center;
+margin-top: 78px;
+}
+.text{
+    color:  #C4C4C4;
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+border: 1px solid #FFF;
+width: 450px;
+height: 75px;
+text-align: center;
+margin-top: 14px;
+}
+.contacts_right{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.footer_wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 24px;
+    padding-bottom:23px ;
+    
+    
+}
+.footer{
+    background-color:   #21062A;
+}
+.footer_logo{
+    width: 197px;
+height: 53px;
+flex-shrink: 0;
+}
+.footer_icones{
+    display: flex;
+    gap:10px;
+    align-items: center;
+}
+.privacy{
+    color:  #FFF;
+
+/* текст 1 */
+font-family: Oswald;
+font-size: 18px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+
+}
+
